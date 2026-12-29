@@ -6,6 +6,7 @@
   "version": "v2.0.0",
   "developer": "HelloImDani123",
   "description": "Deco y dibujos con Claude en el editor",
+  "resources": { "sprites": ["resources/*.png"] },
   "dependencies": { "geode.node-ids": ">=v1.20.0" },
   "settings": {
     "api-key": { "type": "string", "name": "API key de Claude", "default": "" }
