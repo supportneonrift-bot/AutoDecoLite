@@ -1,0 +1,13 @@
+{
+  "geode": "6.2.0",
+  "gd": { "android": "2.2091" },
+  "id": "dani.autodecolite",
+  "name": "AutoDecoLite",
+  "version": "v2.0.0",
+  "developer": "HelloImDani123",
+  "description": "Deco y dibujos con Claude en el editor",
+  "dependencies": { "geode.node-ids": ">=v1.20.0" },
+  "settings": {
+    "api-key": { "type": "string", "name": "API key de Claude", "default": "" }
+  }
+}
